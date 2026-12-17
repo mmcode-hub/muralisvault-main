@@ -1,0 +1,15 @@
+title: "MuralisVault"
+description: "An Academic and Professional Knowledge Portfolio"
+url: "https://mmcode-hub.github.io"
+baseurl: "/muralisvault-main"
+
+author:
+  name: "Muralidharan Murugesan"
+  bio: "Academic Professional | Computer Science"
+  location: "India"
+
+markdown: kramdown
+permalink: pretty
+
+plugins:
+  - jekyll-seo-tag
