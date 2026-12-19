@@ -245,5 +245,89 @@ body {
     font-size: 28px;
   }
 
+/* HOMEPAGE TWO COLUMN LAYOUT */
+
+.welcome-section {
+  max-width: 1200px;
+  margin: 45px auto;
+  padding: 30px;
+
+  display: flex !important;
+  flex-direction: row;
+  align-items: center;
+  gap: 40px;
+
+  background: #ffffff;
+}
+
+/* LEFT SIDE */
+
+.profile-panel {
+  flex: 0 0 40%;
+  text-align: center;
+}
+
+.profile-panel img {
+  width: 270px;
+  height: 320px;
+  object-fit: cover;
+  border: 2px solid #cccccc;
+  padding: 3px;
+}
+
+.profile-panel h2 {
+  color: #17365d;
+  font-size: 25px;
+}
+
+.profile-designation {
+  color: #007c91;
+  font-size: 18px;
+}
+
+/* RIGHT SIDE */
+
+.welcome-content {
+  flex: 1;
+  text-align: left;
+  padding: 20px;
+}
+
+.welcome-content h1 {
+  color: #17365d;
+  font-size: 34px;
+  margin-bottom: 20px;
+}
+
+.welcome-content h3 {
+  color: #007c91;
+  font-size: 21px;
+}
+
+.welcome-content p {
+  font-size: 19px;
+  line-height: 1.8;
+  text-align: justify;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+  .welcome-section {
+    flex-direction: column;
+  }
+
+  .profile-panel {
+    width: 100%;
+  }
+
+  .welcome-content {
+    width: 100%;
+    text-align: center;
+  }
+
+}
+  
 }
 }
