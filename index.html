@@ -5,20 +5,28 @@ title: Home
 
 <section class="welcome-section">
 
-  <div class="welcome-image">
+  <!-- LEFT COLUMN: PROFILE -->
+
+  <div class="profile-panel">
+
     <img src="{{ '/assets/images/profile.jpg' | relative_url }}"
          alt="Dr. Muralidharan Murugesan">
-  </div>
-
-  <div class="welcome-content">
-
-    <p class="welcome-label">ACADEMIC PROFESSIONAL PORTFOLIO</p>
-
-    <h1>Welcome to MuralisVault</h1>
 
     <h2>Dr. Muralidharan Murugesan</h2>
 
-    <h3>Educator | Researcher | Academic Professional</h3>
+    <p class="profile-designation">
+      Educator | Researcher | Developer
+    </p>
+
+  </div>
+
+  <!-- RIGHT COLUMN: INTRODUCTION -->
+
+  <div class="welcome-content">
+
+    <h1>Welcome to MuralisVault</h1>
+
+    <h3>Academic Professional Portfolio</h3>
 
     <p>
       An academic journey spanning 38 years of teaching,
@@ -35,36 +43,53 @@ title: Home
 
 </section>
 
+<!-- THREE MAIN SECTIONS -->
+
 <section class="main-sections">
 
   <a href="{{ '/academic/' | relative_url }}" class="section-card">
+
     <div class="card-icon">🎓</div>
+
     <h2>Academic</h2>
+
     <p>
       Educational qualifications, teaching experience,
       research interests and publications.
     </p>
+
     <span>Explore Academic →</span>
+
   </a>
 
   <a href="{{ '/professional/' | relative_url }}" class="section-card">
+
     <div class="card-icon">🏛️</div>
+
     <h2>Professional</h2>
+
     <p>
       Professional associations, journal reviewing,
       academic services and recognitions.
     </p>
+
     <span>Explore Professional →</span>
+
   </a>
 
   <a href="{{ '/personal/' | relative_url }}" class="section-card">
+
     <div class="card-icon">📷</div>
+
     <h2>Personal Interests</h2>
+
     <p>
       Temple visits, historical explorations,
       travel experiences and photography.
     </p>
+
     <span>Explore Interests →</span>
+
   </a>
 
 </section>
