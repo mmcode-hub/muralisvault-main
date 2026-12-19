@@ -156,5 +156,94 @@ body {
   .hero h1 {
     font-size: 29px;
   }
+/* HOMEPAGE WELCOME SECTION */
 
+.welcome-section {
+  max-width: 1200px;
+  margin: 45px auto;
+  padding: 25px 30px;
+
+  display: grid;
+  grid-template-columns: 40% 60%;
+  align-items: center;
+
+  background: #ffffff;
+  gap: 30px;
+}
+
+/* LEFT PROFILE COLUMN */
+
+.profile-panel {
+  text-align: center;
+  padding: 15px;
+}
+
+.profile-panel img {
+  width: 270px;
+  height: 320px;
+  object-fit: cover;
+
+  border: 2px solid #cccccc;
+  padding: 3px;
+}
+
+.profile-panel h2 {
+  color: #17365d;
+  font-size: 25px;
+  margin-top: 20px;
+}
+
+.profile-designation {
+  font-size: 19px;
+  color: #007c91;
+  font-weight: 500;
+}
+
+/* RIGHT INTRODUCTION COLUMN */
+
+.welcome-content {
+  padding: 25px 35px;
+}
+
+.welcome-content h1 {
+  color: #17365d;
+  font-size: 34px;
+  margin-bottom: 25px;
+}
+
+.welcome-content h3 {
+  color: #007c91;
+  font-size: 21px;
+}
+
+.welcome-content p {
+  font-size: 19px;
+  line-height: 1.8;
+  text-align: justify;
+  margin-top: 25px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+  .welcome-section {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .welcome-content {
+    padding: 15px;
+  }
+
+  .profile-panel img {
+    width: 230px;
+    height: 270px;
+  }
+
+  .welcome-content h1 {
+    font-size: 28px;
+  }
+
+}
 }
