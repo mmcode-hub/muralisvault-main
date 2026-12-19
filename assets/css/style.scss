@@ -41,20 +41,24 @@ a:hover {
    ================================= */
 
 .site-header {
-  background: var(--primary);
-  color: var(--white);
-  padding: 22px 5%;
+  background: #17365d;
+  color: #ffffff;
+  padding: 18px 5%;
+  border-bottom: 4px solid #007c91;
 }
 
 .header-container {
-  max-width: 1250px;
+  max-width: 1300px;
   margin: auto;
+
   display: flex;
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
   gap: 20px;
 }
+
+/* LOGO AND BRAND */
 
 .site-brand {
   display: flex;
@@ -68,12 +72,28 @@ a:hover {
   height: 65px;
   object-fit: contain;
   display: block;
-  flex-shrink: 0;
 }
 
 .brand-text {
   display: flex;
   flex-direction: column;
+}
+
+.brand-text a {
+  color: #ffffff !important;
+  text-decoration: none;
+}
+
+.brand-text h1 {
+  color: #ffffff !important;
+  margin: 0;
+  font-size: 30px;
+}
+
+.brand-text p {
+  color: #ffffff !important;
+  margin: 4px 0 0;
+  font-size: 13px;
 }
 
 /* =================================
@@ -82,19 +102,27 @@ a:hover {
 
 .main-navigation {
   display: flex;
+  align-items: center;
+  justify-content: flex-end;
   flex-wrap: wrap;
-  gap: 25px;
+  gap: 12px;
+  margin-left: auto;
 }
 
 .main-navigation a {
-  color: white;
-  font-weight: bold;
+  color: #ffffff !important;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 9px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: all 0.3s ease;
 }
 
 .main-navigation a:hover {
-  color: #66d9e8;
+  background: #007c91;
+  color: #ffffff !important;
 }
-
 /* =================================
    GENERAL HERO SECTION
    ================================= */
