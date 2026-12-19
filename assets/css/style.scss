@@ -56,18 +56,24 @@ a:hover {
   gap: 20px;
 }
 
-.site-brand a {
-  color: white;
+.site-brand {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-shrink: 0;
 }
 
-.site-brand h1 {
-  margin: 0;
-  font-size: 30px;
+.site-logo {
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+  display: block;
+  flex-shrink: 0;
 }
 
-.site-brand p {
-  margin: 3px 0;
-  font-size: 14px;
+.brand-text {
+  display: flex;
+  flex-direction: column;
 }
 
 /* =================================
