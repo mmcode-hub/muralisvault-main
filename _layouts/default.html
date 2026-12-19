@@ -26,23 +26,25 @@
   <div class="header-container">
 
     <div class="site-brand">
-      <a href="{{ '/' | relative_url }}">
-        <h1>{{ site.title }}</h1>
-      </a>
 
-      <p>{{ site.description }}</p>
+      <img src="{{ '/assets/images/muralisvault-logo.png' | relative_url }}"
+           alt="MuralisVault Logo"
+           class="site-logo">
+
+      <div class="brand-text">
+        <a href="{{ '/' | relative_url }}">
+          <h1>{{ site.title }}</h1>
+          <p>{{ site.description }}</p>
+        </a>
+      </div>
+
     </div>
 
     <nav class="main-navigation">
-
       <a href="{{ '/' | relative_url }}">Home</a>
-
       <a href="{{ '/academic/' | relative_url }}">Academic</a>
-
       <a href="{{ '/professional/' | relative_url }}">Professional</a>
-
       <a href="{{ '/personal/' | relative_url }}">Personal Interests</a>
-
     </nav>
 
   </div>
