@@ -3,6 +3,10 @@
 
 @charset "utf-8";
 
+/* =================================
+   MURALISVAULT - MAIN DESIGN
+   ================================= */
+
 :root {
   --primary: #17365d;
   --secondary: #007c91;
@@ -23,7 +27,18 @@ body {
   line-height: 1.7;
 }
 
-/* Header */
+a {
+  color: var(--secondary);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--primary);
+}
+
+/* =================================
+   HEADER
+   ================================= */
 
 .site-header {
   background: var(--primary);
@@ -55,7 +70,9 @@ body {
   font-size: 14px;
 }
 
-/* Navigation */
+/* =================================
+   NAVIGATION
+   ================================= */
 
 .main-navigation {
   display: flex;
@@ -72,7 +89,9 @@ body {
   color: #66d9e8;
 }
 
-/* Hero section */
+/* =================================
+   GENERAL HERO SECTION
+   ================================= */
 
 .hero {
   text-align: center;
@@ -90,72 +109,9 @@ body {
   font-size: 27px;
 }
 
-/* Main cards */
-
-.main-sections {
-  max-width: 1200px;
-  margin: 45px auto;
-  padding: 0 20px;
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 25px;
-}
-
-.section-card {
-  background: white;
-  padding: 35px 25px;
-  border-radius: 12px;
-  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
-  border-top: 5px solid var(--secondary);
-  color: var(--text);
-  transition: transform 0.3s ease;
-}
-
-.section-card:hover {
-  transform: translateY(-7px);
-}
-
-.section-card h2 {
-  color: var(--primary);
-}
-
-.section-card span {
-  color: var(--secondary);
-  font-weight: bold;
-}
-
-/* Footer */
-
-.site-footer {
-  background: var(--primary);
-  color: white;
-  text-align: center;
-  padding: 25px;
-  margin-top: 50px;
-  font-size: 14px;
-}
-
-/* Responsive design */
-
-@media (max-width: 768px) {
-
-  .header-container {
-    flex-direction: column;
-    text-align: center;
-  }
-
-  .main-navigation {
-    justify-content: center;
-    gap: 15px;
-  }
-
-  .main-sections {
-    grid-template-columns: 1fr;
-  }
-
-  .hero h1 {
-    font-size: 29px;
-    /* HOMEPAGE WELCOME SECTION */
+/* =================================
+   HOMEPAGE WELCOME SECTION
+   ================================= */
 
 .welcome-section {
   max-width: 1200px;
@@ -167,10 +123,10 @@ body {
   align-items: center;
   gap: 40px;
 
-  background: #ffffff;
+  background: white;
 }
 
-/* LEFT PROFILE COLUMN */
+/* LEFT COLUMN - PROFILE */
 
 .profile-panel {
   flex: 0 0 40%;
@@ -187,17 +143,18 @@ body {
 }
 
 .profile-panel h2 {
-  color: #17365d;
+  color: var(--primary);
   font-size: 25px;
   margin-top: 20px;
 }
 
 .profile-designation {
-  color: #007c91;
+  color: var(--secondary);
   font-size: 19px;
+  font-weight: 500;
 }
 
-/* RIGHT INTRODUCTION COLUMN */
+/* RIGHT COLUMN - INTRODUCTION */
 
 .welcome-content {
   flex: 1;
@@ -206,13 +163,13 @@ body {
 }
 
 .welcome-content h1 {
-  color: #17365d;
+  color: var(--primary);
   font-size: 34px;
   margin-bottom: 20px;
 }
 
 .welcome-content h3 {
-  color: #007c91;
+  color: var(--secondary);
   font-size: 21px;
 }
 
@@ -223,21 +180,104 @@ body {
   margin-top: 25px;
 }
 
-/* MOBILE RESPONSIVENESS */
+/* =================================
+   THREE MAIN SECTION CARDS
+   ================================= */
+
+.main-sections {
+  max-width: 1200px;
+  margin: 45px auto;
+  padding: 0 20px;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.section-card {
+  display: block;
+  background: white;
+  padding: 35px 25px;
+  border-radius: 12px;
+
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+
+  border-top: 5px solid var(--secondary);
+
+  color: var(--text);
+
+  transition: transform 0.3s ease;
+}
+
+.section-card:hover {
+  transform: translateY(-7px);
+}
+
+.section-card h2 {
+  color: var(--primary);
+}
+
+.section-card p {
+  color: var(--text);
+}
+
+.section-card span {
+  color: var(--secondary);
+  font-weight: bold;
+}
+
+.card-icon {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+/* =================================
+   GENERAL CONTENT CONTAINER
+   ================================= */
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+/* =================================
+   FOOTER
+   ================================= */
+
+.site-footer {
+  background: var(--primary);
+  color: white;
+  text-align: center;
+  padding: 25px;
+  margin-top: 50px;
+  font-size: 14px;
+}
+
+/* =================================
+   MOBILE RESPONSIVENESS
+   ================================= */
 
 @media (max-width: 768px) {
 
+  .header-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .main-navigation {
+    justify-content: center;
+    gap: 15px;
+  }
+
   .welcome-section {
     flex-direction: column;
+    margin: 20px 15px;
+    padding: 20px;
   }
 
   .profile-panel {
     width: 100%;
-  }
-
-  .welcome-content {
-    width: 100%;
-    text-align: center;
   }
 
   .profile-panel img {
@@ -245,9 +285,22 @@ body {
     height: 270px;
   }
 
+  .welcome-content {
+    width: 100%;
+    text-align: center;
+  }
+
   .welcome-content h1 {
     font-size: 28px;
   }
 
-}
+  .main-sections {
+    grid-template-columns: 1fr;
+    margin: 25px auto;
   }
+
+  .hero h1 {
+    font-size: 29px;
+  }
+
+}
