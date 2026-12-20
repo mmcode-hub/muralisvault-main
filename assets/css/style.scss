@@ -437,14 +437,14 @@ a:hover {
 }
 
 /* LEFT COLUMN - PHOTOGRAPHS */
-
 .about-images {
   display: flex;
   flex-direction: column;
-  gap: 25px;
+  justify-content: space-between;
   align-items: center;
+  height: 100%;
+  gap: 30px;
 }
-
 .about-images img {
   width: 100%;
   max-width: 350px;
@@ -485,10 +485,12 @@ a:hover {
     margin: 20px 15px;
     padding: 20px;
   }
-
-  .about-images {
-    flex-direction: column;
-  }
+   
+.about-images {
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 25px;
+}
 
   .about-images img {
     max-width: 100%;
