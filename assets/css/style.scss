@@ -418,3 +418,96 @@ a:hover {
 .profile-panel a[href^="mailto:"] {
   color: #17365d;
 }
+/* =================================
+   ABOUT ME - TWO COLUMN LAYOUT
+   ================================= */
+
+.about-page {
+  max-width: 1200px;
+  margin: 45px auto;
+  padding: 35px;
+
+  display: grid;
+  grid-template-columns: 35% 65%;
+  gap: 35px;
+
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+/* LEFT COLUMN - PHOTOGRAPHS */
+
+.about-images {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  align-items: center;
+}
+
+.about-images img {
+  width: 100%;
+  max-width: 350px;
+  height: 260px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+}
+
+/* RIGHT COLUMN - INTRODUCTION */
+
+.about-content {
+  padding: 5px 15px;
+}
+
+.about-content h1 {
+  color: var(--primary);
+  font-size: 32px;
+  margin-top: 0;
+  margin-bottom: 25px;
+}
+
+.about-content p {
+  color: var(--text);
+  font-size: 17px;
+  line-height: 1.85;
+  text-align: justify;
+  margin-bottom: 20px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+  .about-page {
+    grid-template-columns: 1fr;
+    margin: 20px 15px;
+    padding: 20px;
+  }
+
+  .about-images {
+    flex-direction: column;
+  }
+
+  .about-images img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .about-content {
+    padding: 10px 5px;
+  }
+
+  .about-content h1 {
+    font-size: 27px;
+  }
+
+  .about-content p {
+    font-size: 16px;
+    text-align: left;
+  }
+
+}
+
+
