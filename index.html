@@ -3,6 +3,8 @@ layout: default
 title: Home
 ---
 
+<!-- WELCOME SECTION -->
+
 <section class="welcome-section">
 
   <!-- LEFT COLUMN: PROFILE -->
@@ -18,7 +20,33 @@ title: Home
       Educator | Researcher | Developer
     </p>
 
+    <!-- SOCIAL MEDIA LINKS -->
+
+    <div class="social-links">
+
+      <a href="https://linkedin.com/in/muralitalks"
+         target="_blank" rel="noopener noreferrer"
+         aria-label="LinkedIn">in</a>
+
+      <a href="https://facebook.com/muralioff"
+         target="_blank" rel="noopener noreferrer"
+         aria-label="Facebook">f</a>
+
+      <a href="https://x.com/muralinehru"
+         target="_blank" rel="noopener noreferrer"
+         aria-label="X">𝕏</a>
+
+      <a href="https://instagram.com/muralioff"
+         target="_blank" rel="noopener noreferrer"
+         aria-label="Instagram">◎</a>
+
+      <a href="mailto:mmezhind@gmail.com"
+         aria-label="Email">✉</a>
+
+    </div>
+
   </div>
+
 
   <!-- RIGHT COLUMN: INTRODUCTION -->
 
@@ -26,69 +54,90 @@ title: Home
 
     <h1>Welcome to MuralisVault</h1>
 
-    <h3>Academic Professional Portfolio</h3>
+    <h3>An Archive of Experiences, Explorations and Knowledge</h3>
 
     <p>
-      An academic journey spanning 38 years of teaching,
-      research, academic administration and professional
-      contributions in Computer Science.
+      Welcome to my personal digital space. MuralisVault brings
+      together my academic journey, professional experiences,
+      explorations of historical and cultural heritage, personal
+      reflections and knowledge resources.
     </p>
 
     <p>
-      Explore my academic achievements, professional
-      engagements and personal interests through this portfolio.
+      Explore my journey through education, discover places of
+      historical and cultural significance, and access a collection
+      of computing knowledge and learning resources.
     </p>
 
   </div>
 
 </section>
 
-<!-- THREE MAIN SECTIONS -->
+
+<!-- THREE MAIN PORTAL CARDS -->
 
 <section class="main-sections">
 
-  <a href="{{ '/academic/' | relative_url }}" class="section-card">
 
-    <div class="card-icon">🎓</div>
+  <!-- ACADEMIC PORTAL -->
 
-    <h2>Academic</h2>
+  <a href="https://academic.muralisvault.in/"
+     class="section-card">
+
+    <img src="{{ '/assets/images/academic-card.webp' | relative_url }}"
+         alt="Academic activities at Nehru Memorial College"
+         class="card-image">
+
+    <h2>Academic Portal</h2>
 
     <p>
-      Educational qualifications, teaching experience,
-      research interests and publications.
+      Academic qualifications, teaching experience, research,
+      publications and professional contributions.
     </p>
 
     <span>Explore Academic →</span>
 
   </a>
 
-  <a href="{{ '/professional/' | relative_url }}" class="section-card">
 
-    <div class="card-icon">🏛️</div>
+  <!-- JOURNEYS PORTAL -->
 
-    <h2>Professional</h2>
+  <a href="https://journeys.muralisvault.in/"
+     class="section-card">
+
+    <img src="{{ '/assets/images/journeys-card.webp' | relative_url }}"
+         alt="South Indian temple architecture"
+         class="card-image">
+
+    <h2>Journeys &amp; Explorations</h2>
 
     <p>
-      Professional associations, journal reviewing,
-      academic services and recognitions.
+      Temple explorations, historical places, archaeological
+      sites, travel diaries and cultural heritage.
     </p>
 
-    <span>Explore Professional →</span>
+    <span>Explore Journeys →</span>
 
   </a>
 
-  <a href="{{ '/personal/' | relative_url }}" class="section-card">
 
-    <div class="card-icon">📷</div>
+  <!-- KNOWLEDGE REPOSITORY -->
 
-    <h2>Personal Interests</h2>
+  <a href="https://knowledge.muralisvault.in/"
+     class="section-card">
+
+    <img src="{{ '/assets/images/knowledge-card.webp' | relative_url }}"
+         alt="Apple IIe vintage personal computer"
+         class="card-image">
+
+    <h2>Knowledge Repository</h2>
 
     <p>
-      Temple visits, historical explorations,
-      travel experiences and photography.
+      Computing, programming, artificial intelligence,
+      teaching resources and e-content.
     </p>
 
-    <span>Explore Interests →</span>
+    <span>Explore Knowledge →</span>
 
   </a>
 
