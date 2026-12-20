@@ -346,6 +346,16 @@ a:hover {
   border-radius: 8px;
   margin-bottom: 18px;
 }
-   
+/* =================================
+   THREE MAIN PORTAL CARD IMAGES
+   ================================= */
+
+.section-card .card-image {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}   
 
 }
