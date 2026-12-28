@@ -1,4 +1,5 @@
 ---
+layout: reflection
 title: "My First Reflection"
 date: 2027-01-01
 category: Learning
