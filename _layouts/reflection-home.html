@@ -1,0 +1,304 @@
+---
+layout: default
+---
+
+<div class="reflections-home">
+
+  <!-- INTRODUCTION -->
+  <section class="reflections-intro">
+
+    <h1>REFLECTIONS</h1>
+
+    <h2>Thoughts, Experiences and Perspectives</h2>
+
+    <p>
+      An evolving collection of thoughts, experiences and
+      observations on learning, technology, life, heritage
+      and society.
+    </p>
+
+    <!-- SEARCH BOX -->
+    <div class="reflection-search">
+      <input
+        type="search"
+        id="reflection-search"
+        placeholder="Search reflections by title, keyword or topic..."
+        aria-label="Search reflections">
+      <div id="reflection-search-results"></div>
+    </div>
+
+  </section>
+
+
+  <!-- THREE COLUMN SECTION -->
+  <section class="reflections-columns">
+
+    <!-- LEFT: CATEGORY NAVIGATION -->
+    <aside class="reflection-category-menu">
+
+      <h2>Categories</h2>
+
+      <a href="{{ '/reflections/learning/' | relative_url }}">
+        📖 Learning
+      </a>
+
+      <a href="{{ '/reflections/technology/' | relative_url }}">
+        💻 Technology
+      </a>
+
+      <a href="{{ '/reflections/life/' | relative_url }}">
+        🌱 Life
+      </a>
+
+      <a href="{{ '/reflections/heritage/' | relative_url }}">
+        🛕 Heritage
+      </a>
+
+      <a href="{{ '/reflections/society/' | relative_url }}">
+        🌍 Society
+      </a>
+
+    </aside>
+
+
+    <!-- CENTRE: LATEST ARTICLES -->
+    <section class="reflection-latest">
+
+      <h2>Latest Reflections</h2>
+
+      {% assign recent_posts = site.posts | slice: 0, 5 %}
+
+      {% for post in recent_posts %}
+
+        <article class="reflection-latest-card">
+
+          <h3>
+            <a href="{{ post.url | relative_url }}">
+              {{ post.title }}
+            </a>
+          </h3>
+
+          {% if post.description %}
+            <p>{{ post.description }}</p>
+          {% else %}
+            <p>{{ post.excerpt | strip_html | truncate: 150 }}</p>
+          {% endif %}
+
+          <div class="latest-meta">
+            <span>{{ post.date | date: "%d %B %Y" }}</span>
+            <span>{{ post.category }}</span>
+
+            <span>
+              {% if post.language == "Tamil" %}
+                தமிழ்
+              {% else %}
+                EN
+              {% endif %}
+            </span>
+          </div>
+
+          <a class="latest-read-more"
+             href="{{ post.url | relative_url }}">
+            Read More &rarr;
+          </a>
+
+        </article>
+
+      {% endfor %}
+
+    </section>
+
+
+    <!-- RIGHT: MONTHLY ARCHIVE -->
+    <aside class="reflection-archive">
+
+      <h2>Archives</h2>
+
+      {% assign posts_by_year = site.posts |
+         group_by_exp: "post", "post.date | date: '%Y'" %}
+
+      {% for year_group in posts_by_year %}
+
+        <details class="archive-year">
+
+          <summary>{{ year_group.name }}</summary>
+
+          {% assign posts_by_month = year_group.items |
+             group_by_exp: "post", "post.date | date: '%m'" %}
+
+          {% for month_group in posts_by_month %}
+
+            <a href="{{ '/reflections/archive/' | relative_url }}?year={{ year_group.name }}&amp;month={{ month_group.name }}">
+              {{ month_group.items.first.date | date: "%B" }}
+              ({{ month_group.items.size }})
+            </a>
+
+          {% endfor %}
+
+        </details>
+
+      {% endfor %}
+
+    </aside>
+
+  </section>
+
+
+  <!-- FIVE CATEGORY CARDS -->
+  <section class="reflection-category-cards">
+
+    <h2>Explore the Categories</h2>
+
+
+    <!-- LEARNING -->
+    {% assign learning_posts = site.posts | where: "category", "Learning" %}
+
+    <article class="reflection-category-card">
+
+      <div class="category-icon">📖</div>
+
+      <h3>Learning</h3>
+
+      <p>
+        Thoughts on education, teaching, learning experiences
+        and the pursuit of knowledge.
+      </p>
+
+      {% if learning_posts.size > 0 %}
+        <p class="featured-article">
+          Featured:
+          <a href="{{ learning_posts.first.url | relative_url }}">
+            {{ learning_posts.first.title }}
+          </a>
+        </p>
+      {% endif %}
+
+      <a href="{{ '/reflections/learning/' | relative_url }}">
+        Explore Learning &rarr;
+      </a>
+
+    </article>
+
+
+    <!-- TECHNOLOGY -->
+    {% assign technology_posts = site.posts | where: "category", "Technology" %}
+
+    <article class="reflection-category-card">
+
+      <div class="category-icon">💻</div>
+
+      <h3>Technology</h3>
+
+      <p>
+        Observations on computing, programming, artificial
+        intelligence and technological developments.
+      </p>
+
+      {% if technology_posts.size > 0 %}
+        <p class="featured-article">
+          Featured:
+          <a href="{{ technology_posts.first.url | relative_url }}">
+            {{ technology_posts.first.title }}
+          </a>
+        </p>
+      {% endif %}
+
+      <a href="{{ '/reflections/technology/' | relative_url }}">
+        Explore Technology &rarr;
+      </a>
+
+    </article>
+
+
+    <!-- LIFE -->
+    {% assign life_posts = site.posts | where: "category", "Life" %}
+
+    <article class="reflection-category-card">
+
+      <div class="category-icon">🌱</div>
+
+      <h3>Life</h3>
+
+      <p>
+        Personal experiences, memories, observations and
+        lessons gathered through life.
+      </p>
+
+      {% if life_posts.size > 0 %}
+        <p class="featured-article">
+          Featured:
+          <a href="{{ life_posts.first.url | relative_url }}">
+            {{ life_posts.first.title }}
+          </a>
+        </p>
+      {% endif %}
+
+      <a href="{{ '/reflections/life/' | relative_url }}">
+        Explore Life &rarr;
+      </a>
+
+    </article>
+
+
+    <!-- HERITAGE -->
+    {% assign heritage_posts = site.posts | where: "category", "Heritage" %}
+
+    <article class="reflection-category-card">
+
+      <div class="category-icon">🛕</div>
+
+      <h3>Heritage</h3>
+
+      <p>
+        Reflections on temples, architecture, history,
+        archaeology and cultural traditions.
+      </p>
+
+      {% if heritage_posts.size > 0 %}
+        <p class="featured-article">
+          Featured:
+          <a href="{{ heritage_posts.first.url | relative_url }}">
+            {{ heritage_posts.first.title }}
+          </a>
+        </p>
+      {% endif %}
+
+      <a href="{{ '/reflections/heritage/' | relative_url }}">
+        Explore Heritage &rarr;
+      </a>
+
+    </article>
+
+
+    <!-- SOCIETY -->
+    {% assign society_posts = site.posts | where: "category", "Society" %}
+
+    <article class="reflection-category-card">
+
+      <div class="category-icon">🌍</div>
+
+      <h3>Society</h3>
+
+      <p>
+        Thoughts on social developments, community participation
+        and the changing world around us.
+      </p>
+
+      {% if society_posts.size > 0 %}
+        <p class="featured-article">
+          Featured:
+          <a href="{{ society_posts.first.url | relative_url }}">
+            {{ society_posts.first.title }}
+          </a>
+        </p>
+      {% endif %}
+
+      <a href="{{ '/reflections/society/' | relative_url }}">
+        Explore Society &rarr;
+      </a>
+
+    </article>
+
+  </section>
+
+</div>
