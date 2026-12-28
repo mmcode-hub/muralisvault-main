@@ -1,0 +1,57 @@
+---
+layout: default
+---
+
+<section class="reflection-archive-page">
+
+  <div class="article-breadcrumb">
+    <a href="{{ '/' | relative_url }}">Home</a>
+    &raquo;
+    <a href="{{ '/reflections/' | relative_url }}">Reflections</a>
+    &raquo;
+    Archives
+  </div>
+
+  <header class="archive-page-header">
+    <h1 id="archive-heading">Reflections Archive</h1>
+    <p id="archive-description">
+      Browse reflections by publication month.
+    </p>
+  </header>
+
+  <div id="reflection-archive-results">
+    <p>Loading archived reflections...</p>
+  </div>
+
+  <div class="category-navigation">
+
+    <a href="{{ '/reflections/' | relative_url }}">
+      &larr; All Reflections
+    </a>
+
+    <a href="{{ '/' | relative_url }}">
+      Home
+    </a>
+
+  </div>
+
+</section>
+
+<script type="application/json" id="reflection-archive-index">
+[
+{% for post in site.posts %}
+  {
+    "title": {{ post.title | jsonify }},
+    "url": {{ post.url | relative_url | jsonify }},
+    "description": {{ post.description | default: post.excerpt | strip_html | strip_newlines | jsonify }},
+    "date": {{ post.date | date: "%d %B %Y" | jsonify }},
+    "year": {{ post.date | date: "%Y" | jsonify }},
+    "month": {{ post.date | date: "%m" | jsonify }},
+    "category": {{ post.category | jsonify }},
+    "language": {{ post.language | default: "English" | jsonify }}
+  }{% unless forloop.last %},{% endunless %}
+{% endfor %}
+]
+</script>
+
+<script src="{{ '/assets/js/reflection-archive.js' | relative_url }}"></script>
