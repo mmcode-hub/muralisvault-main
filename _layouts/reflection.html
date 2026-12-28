@@ -1,0 +1,99 @@
+---
+layout: default
+---
+
+<article class="reflection-article">
+
+  <!-- BREADCRUMB NAVIGATION -->
+  <div class="article-breadcrumb">
+    <a href="{{ '/' | relative_url }}">Home</a>
+    &raquo;
+    <a href="{{ '/reflections/' | relative_url }}">Reflections</a>
+    &raquo;
+    <a href="{{ '/reflections/' | append: page.category | slugify | append: '/' | relative_url }}">
+      {{ page.category }}
+    </a>
+  </div>
+
+  <!-- ARTICLE HEADER -->
+  <header class="article-header">
+
+    <h1>{{ page.title }}</h1>
+
+    {% if page.description %}
+      <p class="article-description">{{ page.description }}</p>
+    {% endif %}
+
+    <div class="article-meta">
+      <span>{{ page.date | date: "%d %B %Y" }}</span>
+      <span>{{ page.category }}</span>
+      <span>
+        {% if page.language == "Tamil" %}
+          தமிழ்
+        {% else %}
+          English
+        {% endif %}
+      </span>
+    </div>
+
+  </header>
+
+  <!-- ARTICLE CONTENT -->
+  <div class="article-content">
+    {{ content }}
+  </div>
+
+  <!-- KEYWORDS -->
+  {% if page.keywords %}
+    <div class="article-keywords">
+      <strong>Keywords:</strong>
+      {% for keyword in page.keywords %}
+        <span>{{ keyword }}</span>
+      {% endfor %}
+    </div>
+  {% endif %}
+
+  <!-- RELATED ARTICLES -->
+  <section class="related-articles">
+
+    <h2>Related Reflections</h2>
+
+    {% assign related_count = 0 %}
+
+    {% for post in site.posts %}
+      {% if post.category == page.category and post.url != page.url %}
+        {% if related_count < 2 %}
+          <p>
+            <a href="{{ post.url | relative_url }}">
+              {{ post.title }}
+            </a>
+          </p>
+          {% assign related_count = related_count | plus: 1 %}
+        {% endif %}
+      {% endif %}
+    {% endfor %}
+
+    {% if related_count == 0 %}
+      <p>More reflections in this category will appear here.</p>
+    {% endif %}
+
+  </section>
+
+  <!-- ARTICLE NAVIGATION -->
+  <div class="article-navigation">
+
+    <a href="{{ '/reflections/' | append: page.category | slugify | append: '/' | relative_url }}">
+      &larr; Back to {{ page.category }}
+    </a>
+
+    <a href="{{ '/reflections/' | relative_url }}">
+      All Reflections
+    </a>
+
+    <a href="{{ '/' | relative_url }}">
+      Home
+    </a>
+
+  </div>
+
+</article>
