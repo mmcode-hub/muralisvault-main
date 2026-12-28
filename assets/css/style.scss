@@ -1214,3 +1214,86 @@ a:hover {
     padding: 13px 15px;
   }
 }
+/* =========================================
+   REFLECTIONS – ARCHIVE PAGE DESIGN
+   ========================================= */
+
+.reflection-archive-page {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 35px 40px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+/* Archive heading */
+
+.archive-page-header {
+  padding-bottom: 22px;
+  margin-bottom: 25px;
+  border-bottom: 2px solid #e2eaf0;
+}
+
+.archive-page-header h1 {
+  color: #17365d;
+  font-size: 30px;
+}
+
+.archive-page-header p {
+  color: #52677d;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* Archived article entries */
+
+.archive-article-item {
+  padding: 20px 0;
+  border-bottom: 1px solid #e2eaf0;
+}
+
+.archive-article-item h2 {
+  font-size: 21px;
+  margin-bottom: 10px;
+}
+
+.archive-article-item h2 a {
+  color: #17365d;
+  text-decoration: none;
+}
+
+.archive-article-item h2 a:hover {
+  color: #007c91;
+}
+
+.archive-article-item p {
+  color: #52677d;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.archive-article-meta {
+  color: #007c91;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+/* Mobile display */
+
+@media screen and (max-width: 600px) {
+
+  .reflection-archive-page {
+    padding: 22px 18px;
+    margin: 15px auto;
+  }
+
+  .archive-page-header h1 {
+    font-size: 25px;
+  }
+
+  .archive-article-item h2 {
+    font-size: 19px;
+  }
+
+}
