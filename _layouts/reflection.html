@@ -2,6 +2,8 @@
 layout: default
 ---
 
+{% assign category_slug = page.category | slugify %}
+
 <article class="reflection-article">
 
   <!-- BREADCRUMB NAVIGATION -->
@@ -10,7 +12,7 @@ layout: default
     &raquo;
     <a href="{{ '/reflections/' | relative_url }}">Reflections</a>
     &raquo;
-    <a href="{{ '/reflections/' | append: page.category | slugify | append: '/' | relative_url }}">
+    <a href="{{ '/reflections/' | append: category_slug | append: '/' | relative_url }}">
       {{ page.category }}
     </a>
   </div>
@@ -82,7 +84,7 @@ layout: default
   <!-- ARTICLE NAVIGATION -->
   <div class="article-navigation">
 
-    <a href="{{ '/reflections/' | append: page.category | slugify | append: '/' | relative_url }}">
+    <a href="{{ '/reflections/' | append: category_slug | append: '/' | relative_url }}">
       &larr; Back to {{ page.category }}
     </a>
 
