@@ -1126,3 +1126,91 @@ a:hover {
   }
 
 }
+/* =========================================
+   REFLECTIONS – HOMEPAGE REFINEMENTS
+   ========================================= */
+
+/* Compact introductory section */
+
+.reflections-intro {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 10px 15px 25px;
+}
+
+.reflections-intro h1 {
+  margin-bottom: 7px;
+  font-size: 34px;
+}
+
+.reflections-intro h2 {
+  margin-top: 8px;
+  margin-bottom: 10px;
+  font-size: 22px;
+}
+
+.reflections-intro p {
+  max-width: 760px;
+  margin: 10px auto 18px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* More prominent search box */
+
+.reflection-search {
+  max-width: 650px;
+  margin: 22px auto 5px;
+}
+
+.reflection-search input {
+  width: 100%;
+  padding: 15px 20px;
+  background: #f4f7fa;
+  border: 2px solid #007c91;
+  border-radius: 8px;
+  font-size: 16px;
+  color: #263238;
+  box-shadow: 0 2px 7px rgba(0,0,0,0.06);
+}
+
+.reflection-search input:focus {
+  outline: none;
+  border-color: #17365d;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(0,124,145,0.12);
+}
+
+/* Stronger category navigation */
+
+.reflection-category-menu a {
+  font-weight: 600;
+  font-size: 15px;
+  padding: 13px 15px;
+}
+
+/* Mobile refinements */
+
+@media screen and (max-width: 600px) {
+
+  .reflections-intro {
+    padding: 5px 0 20px;
+  }
+
+  .reflections-intro h1 {
+    font-size: 29px;
+  }
+
+  .reflections-intro h2 {
+    font-size: 20px;
+  }
+
+  .reflections-intro p {
+    font-size: 15px;
+  }
+
+  .reflection-search input {
+    font-size: 15px;
+    padding: 13px 15px;
+  }
+}
