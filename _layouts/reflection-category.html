@@ -1,0 +1,94 @@
+---
+layout: default
+---
+
+<section class="reflection-category-page">
+
+  <!-- BREADCRUMB NAVIGATION -->
+  <div class="article-breadcrumb">
+    <a href="{{ '/' | relative_url }}">Home</a>
+    &raquo;
+    <a href="{{ '/reflections/' | relative_url }}">Reflections</a>
+    &raquo;
+    {{ page.category }}
+  </div>
+
+  <!-- CATEGORY HEADER -->
+  <header class="category-header">
+
+    <h1>{{ page.category }}</h1>
+
+    {% if page.description %}
+      <p>{{ page.description }}</p>
+    {% endif %}
+
+  </header>
+
+  <!-- CATEGORY ARTICLE LIST -->
+  <div class="category-article-list">
+
+    {% assign category_posts = site.posts | where: "category", page.category %}
+
+    {% if category_posts.size > 0 %}
+
+      {% for post in category_posts %}
+
+        <article class="category-article-card">
+
+          <h2>
+            <a href="{{ post.url | relative_url }}">
+              {{ post.title }}
+            </a>
+          </h2>
+
+          {% if post.description %}
+            <p>{{ post.description }}</p>
+          {% else %}
+            <p>{{ post.excerpt | strip_html | truncate: 180 }}</p>
+          {% endif %}
+
+          <div class="category-article-meta">
+
+            <span>{{ post.date | date: "%d %B %Y" }}</span>
+
+            <span>
+              {% if post.language == "Tamil" %}
+                தமிழ்
+              {% else %}
+                English
+              {% endif %}
+            </span>
+
+          </div>
+
+          <a class="category-read-more"
+             href="{{ post.url | relative_url }}">
+            Read Article &rarr;
+          </a>
+
+        </article>
+
+      {% endfor %}
+
+    {% else %}
+
+      <p>Articles in this category will be added soon.</p>
+
+    {% endif %}
+
+  </div>
+
+  <!-- CATEGORY NAVIGATION -->
+  <div class="category-navigation">
+
+    <a href="{{ '/reflections/' | relative_url }}">
+      &larr; All Reflections
+    </a>
+
+    <a href="{{ '/' | relative_url }}">
+      Home
+    </a>
+
+  </div>
+
+</section>
